@@ -1,0 +1,9 @@
+bun run format
+
+bun run lint
+
+bun run format:check
+
+bun run types:check
+
+bun run build
